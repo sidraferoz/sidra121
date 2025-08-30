@@ -1,0 +1,70 @@
+body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f0eeee;
+      color: #111;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 25px;
+      border-bottom: 1px solid #ddd;
+    }
+    header img {
+      height: 40px;
+    }
+    header .menu, header .icons {
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    /* Popular Search */
+    .popular-search {
+      text-align: center;
+      padding: 30px 15px;
+    }
+    .popular-search h2 {
+      font-size: 22px;
+      margin-bottom: 15px;
+    }
+    .popular-search a {
+      color: #111;
+      text-decoration: none;
+      margin: 0 6px;
+      display: inline-block;
+    }
+    .popular-search a:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 30px 15px;
+      background: #f9f9f9;
+      margin-top: 30px;
+    }
+    footer h3 {
+      font-size: 16px;
+      margin: 15px 0;
+    }
+    footer p {
+      font-size: 14px;
+      color: #555;
+    }
+    footer .payments img {
+      height: 35px;
+      margin: 8px;
+    }
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+    }
+    .whatsapp img {
+      height: 50px;
+    }

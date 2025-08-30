@@ -1,0 +1,93 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f3eeee;
+      color: #eaa8a8;
+    }
+
+    header {
+      background: #eaa8a8;
+      padding: 15px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #e9ebe5;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+    }
+
+    nav a {
+      color: #f2f2f0;
+      margin-left: 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero {
+      background: url( https://p16-va.lemon8cdn.com/tos-maliva-v-ac5634-us/8e050fb4a8c7414fb98869cc830d9bd3~tplv-tej9nj120t-origin.webp );
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+    }
+
+    .categories {
+      padding: 40px 5%;
+      text-align: center;
+    }
+
+    .categories h2 {
+      margin-bottom: 20px;
+      font-size: 2rem;
+    }
+
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .category-card {
+      background: #e4dfdf;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgb(244, 92, 173);
+      padding: 15px;
+      transition: 0.3s;
+    }
+
+    .category-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .category-card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .category-card h3 {
+      margin-top: 10px;
+      font-size: 1.2rem;
+      color: #e8dfdf;
+    }
+
+    footer {
+      background: #eaa8a8;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+
+
+
+
+
